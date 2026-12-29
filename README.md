@@ -1,0 +1,11 @@
+# Images
+
+Pictures of my mod pages, one folder per mod.
+
+| Folder | Used by |
+|---|---|
+| `mods/arcadia_patch_create/curseforge/` | [Arcadia Patch Create](https://www.curseforge.com/minecraft/mc-mods/arcadia-patch-create) |
+
+Address of a file: `https://cdn.jsdelivr.net/gh/Blushister/images@main/<path>`
+
+Do not move or rename a file that a page uses: its picture would disappear.
