@@ -7,6 +7,7 @@ Pictures of my mod pages, one folder per mod.
 | `mods/arcadia_patch_create/curseforge/` | [Arcadia Patch Create](https://www.curseforge.com/minecraft/mc-mods/arcadia-patch-create) |
 | `mods/arcadiabuild/curseforge/` | ArcadiaBuild |
 | `mods/arcadiaguard/curseforge/` | [ArcadiaGuard](https://www.curseforge.com/minecraft/mc-mods/arcadiaguard) |
+| `mods/arcadiatweaks/curseforge/` | [ArcadiaTweaks](https://www.curseforge.com/minecraft/mc-mods/arcadiatweaks) |
 
 Address of a file: `https://cdn.jsdelivr.net/gh/Blushister/images@main/<path>`
 
